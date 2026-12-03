@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T22:10:00-03:00",
+  "title": "Design System: BurgVoid",
+  "extensions": {
+    "colorMeta": {
+      "flame-amber": {
+        "role": "primary",
+        "displayName": "Flame Amber",
+        "canonical": "#FD9519",
+        "tonalRamp": ["#4A2400", "#763D00", "#A65804", "#D4750C", "#FD9519", "#FEA946", "#FFC785", "#FFF0DB"]
+      },
+      "flame-ember": {
+        "role": "primary",
+        "displayName": "Flame Ember",
+        "canonical": "#E87908",
+        "tonalRamp": ["#421E00", "#6B3400", "#9A4E02", "#C46505", "#E87908", "#F59638", "#FDBD7D", "#FFEBD6"]
+      },
+      "roasted-sienna": {
+        "role": "primary",
+        "displayName": "Roasted Sienna",
+        "canonical": "#C25E1B",
+        "tonalRamp": ["#3B1904", "#5F2B09", "#873F10", "#A74E15", "#C25E1B", "#D97F43", "#ECA97C", "#FAE4D4"]
+      },
+      "apricot-glaze": {
+        "role": "primary",
+        "displayName": "Apricot Glaze",
+        "canonical": "#FCE0BB",
+        "tonalRamp": ["#4A3114", "#704D24", "#986B38", "#C28D51", "#E4B27A", "#F4CB9B", "#FCE0BB", "#FFF5E8"]
+      },
+      "cast-iron-navy": {
+        "role": "secondary",
+        "displayName": "Cast-Iron Navy",
+        "canonical": "#12212B",
+        "tonalRamp": ["#0B151C", "#12212B", "#1E3342", "#2F4B5E", "#4A697D", "#728E9F", "#A9BDC9", "#E6EEF2"]
+      },
+      "espresso-char": {
+        "role": "secondary",
+        "displayName": "Espresso Char",
+        "canonical": "#180D0A",
+        "tonalRamp": ["#0F0705", "#180D0A", "#2E1C17", "#4A312A", "#6D4F47", "#94766E", "#C2AAA4", "#EDE3E0"]
+      },
+      "roasted-cocoa": {
+        "role": "secondary",
+        "displayName": "Roasted Cocoa",
+        "canonical": "#4E220D",
+        "tonalRamp": ["#240D04", "#3B1808", "#4E220D", "#6F361C", "#935235", "#B87A5E", "#D9AB96", "#F5E4DC"]
+      },
+      "brioche-cream": {
+        "role": "neutral",
+        "displayName": "Brioche Cream",
+        "canonical": "#FDF6EE",
+        "tonalRamp": ["#3E3226", "#5E4E3D", "#826E5A", "#A6917C", "#C7B5A2", "#E2D4C5", "#F3EADF", "#FDF6EE"]
+      },
+      "ivory-sheet": {
+        "role": "neutral",
+        "displayName": "Ivory Sheet",
+        "canonical": "#FFFFFE",
+        "tonalRamp": ["#333330", "#52524E", "#757570", "#999993", "#BCBCB6", "#DADAD4", "#EFEFEA", "#FFFFFE"]
+      },
+      "parchment-warm": {
+        "role": "neutral",
+        "displayName": "Toasted Parchment",
+        "canonical": "#FDF5E9",
+        "tonalRamp": ["#3F3222", "#5F4D36", "#836D51", "#A79073", "#C8B49A", "#E3D3BE", "#F4E9DA", "#FDF5E9"]
+      },
+      "buttercream-soft": {
+        "role": "neutral",
+        "displayName": "Soft Buttercream",
+        "canonical": "#FEF6E3",
+        "tonalRamp": ["#40341E", "#615030", "#857047", "#A99367", "#CAB68E", "#E5D5B4", "#F5EAD2", "#FEF6E3"]
+      },
+      "warm-umber": {
+        "role": "neutral",
+        "displayName": "Warm Umber",
+        "canonical": "#66594F",
+        "tonalRamp": ["#26201B", "#3E352E", "#544940", "#66594F", "#84776D", "#A69A90", "#C9BFB7", "#ECE7E3"]
+      },
+      "oat-border": {
+        "role": "neutral",
+        "displayName": "Oat Border",
+        "canonical": "#E9DCCB",
+        "tonalRamp": ["#3A2E20", "#584835", "#7A664F", "#9E8970", "#C0AC95", "#D8C7B3", "#E9DCCB", "#F7F1E9"]
+      },
+      "muted-sand": {
+        "role": "neutral",
+        "displayName": "Muted Sand",
+        "canonical": "#C9BBAA",
+        "tonalRamp": ["#332A20", "#4F4234", "#6E5E4D", "#8E7D6A", "#AE9E8C", "#C9BBAA", "#E0D6CA", "#F3EFEA"]
+      },
+      "chili-red": {
+        "role": "semantic",
+        "displayName": "Chili Red",
+        "canonical": "#B93824",
+        "tonalRamp": ["#3D0F08", "#611A10", "#892618", "#A3301E", "#B93824", "#D45D4B", "#E89385", "#FAE0DC"]
+      },
+      "herb-green": {
+        "role": "semantic",
+        "displayName": "Herb Green",
+        "canonical": "#34734B",
+        "tonalRamp": ["#0E2617", "#183D25", "#245737", "#34734B", "#4B8F63", "#74B089", "#A7D1B5", "#E2F2E7"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero uppercase slab-serif statements (FEITO MELHOR.)." },
+      "headline": { "displayName": "Headline", "purpose": "Section banners, promo block titles, and modal headers." },
+      "title": { "displayName": "Title", "purpose": "Uppercase card headings, combo deal titles, and benefit titles." },
+      "body": { "displayName": "Body", "purpose": "Hero lead copy, menu descriptions, modal prose, and footer copy." },
+      "label": { "displayName": "Label", "purpose": "Pill button text, category filter tabs, field labels, kickers, and tabular BRL prices." }
+    },
+    "shadows": [
+      { "name": "card", "value": "0 4px 16px rgba(18, 33, 43, 0.05)", "purpose": "Resting elevation for the main Ivory showcase sheet." },
+      { "name": "product", "value": "0 8px 24px rgba(24, 13, 10, 0.10)", "purpose": "Warm espresso-tinted hover lift on product cards." },
+      { "name": "floating", "value": "0 12px 32px rgba(18, 33, 43, 0.16)", "purpose": "Elevated modal dialogs and slide-over order drawer (up to 0.22 opacity)." },
+      { "name": "cta-glow", "value": "0 6px 18px rgba(253, 149, 25, 0.28)", "purpose": "Warm amber halo under the primary hero CTA button." }
+    ],
+    "motion": [
+      { "name": "ease-snap", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Crisp decelerating curve for button lift and active press transitions." },
+      { "name": "duration-btn", "value": "180ms", "purpose": "Button color, border, and vertical lift transitions." },
+      { "name": "duration-card", "value": "200ms", "purpose": "Menu card lift and product photo hover scale (1.04)." },
+      { "name": "duration-chip", "value": "150ms", "purpose": "Filter tab and quick-add pill state transitions." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pill CTA in Flame Amber for hero actions, combo checkout, and primary confirmations.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Ver Cardápio</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 28px; border-radius: var(--radius-pill, 999px); border: 1.5px solid transparent; background: var(--color-primary, #FD9519); color: var(--color-text-inverse, #FFFFFE); font-family: var(--font-body, 'Poppins', Arial, sans-serif); font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; box-shadow: 0 6px 18px rgba(253, 149, 25, 0.28); transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--color-primary-hover, #E87908); transform: translateY(-2px); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Outline Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined Cast-Iron Navy pill button that inverts to solid fill on hover.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Pedir Agora</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 28px; border-radius: var(--radius-pill, 999px); border: 1.5px solid var(--color-secondary, #12212B); background: transparent; color: var(--color-secondary, #12212B); font-family: var(--font-body, 'Poppins', Arial, sans-serif); font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-secondary:hover { background: var(--color-secondary, #12212B); color: var(--color-text-inverse, #FFFFFE); transform: translateY(-2px); } .ds-btn-secondary:active { transform: scale(0.97); } .ds-btn-secondary:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 3px; }"
+    },
+    {
+      "name": "Dark Action Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Compact Cast-Iron Navy pill button used in the sticky header for bag access.",
+      "html": "<button type=\"button\" class=\"ds-btn-dark\">Pedir Agora (2)</button>",
+      "css": ".ds-btn-dark { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 20px; border-radius: var(--radius-pill, 999px); border: 1.5px solid transparent; background: var(--color-secondary, #12212B); color: var(--color-text-inverse, #FFFFFE); font-family: var(--font-body, 'Poppins', Arial, sans-serif); font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-dark:hover { background: #1e3342; transform: translateY(-1px); } .ds-btn-dark:active { transform: scale(0.97); } .ds-btn-dark:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 3px; }"
+    },
+    {
+      "name": "Category Filter Tabs",
+      "kind": "chip",
+      "refersTo": "chip-filter-active",
+      "description": "Warm parchment pill tray housing single-line category filter tabs.",
+      "html": "<div class=\"ds-chip-tray\" role=\"tablist\"><button type=\"button\" class=\"ds-chip ds-chip--active\" role=\"tab\" aria-selected=\"true\">Destaques</button><button type=\"button\" class=\"ds-chip\" role=\"tab\" aria-selected=\"false\">Carne Bovina</button><button type=\"button\" class=\"ds-chip\" role=\"tab\" aria-selected=\"false\">Combos</button></div>",
+      "css": ".ds-chip-tray { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px; background: var(--color-surface-warm, #FDF5E9); border: 1px solid var(--color-border, #E9DCCB); border-radius: var(--radius-pill, 999px); } .ds-chip { min-height: 36px; padding: 0 16px; border: none; border-radius: var(--radius-pill, 999px); background: transparent; color: var(--color-text-muted, #66594F); font-family: var(--font-body, 'Poppins', Arial, sans-serif); font-size: 12px; font-weight: 700; white-space: nowrap; cursor: pointer; transition: color 150ms ease, background-color 150ms ease; } .ds-chip:hover { color: var(--color-secondary, #12212B); } .ds-chip--active { background: var(--color-secondary, #12212B); color: var(--color-text-inverse, #FFFFFE); } .ds-chip--active:hover { color: var(--color-text-inverse, #FFFFFE); } .ds-chip:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 2px; }"
+    },
+    {
+      "name": "Menu Product Card",
+      "kind": "card",
+      "refersTo": "card-product",
+      "description": "Toasted parchment menu card with uppercase title, two-line summary, tabular price, and quick-add pill.",
+      "html": "<article class=\"ds-product-card\"><div class=\"ds-product-media\"><svg viewBox=\"0 0 40 40\" width=\"48\" height=\"48\" aria-hidden=\"true\"><path d=\"M6 17.5C6 10.5 12.2 6 20 6C27.8 6 34 10.5 34 17.5C34 18.6 33.1 19.5 32 19.5H8C6.9 19.5 6 18.6 6 17.5Z\" fill=\"#FD9519\"/><rect x=\"4.5\" y=\"21.5\" width=\"31\" height=\"4.2\" rx=\"2.1\" fill=\"#FD9519\"/><path d=\"M6 27.5H34C34 30.8 31.3 33.5 28 33.5H12C8.7 33.5 6 30.8 6 27.5Z\" fill=\"#FD9519\"/></svg></div><h3 class=\"ds-product-title\">CARNE &amp; QUEIJO</h3><p class=\"ds-product-desc\">Hambúrguer bovino suculento com queijo derretido e vegetais frescos.</p><div class=\"ds-product-footer\"><span class=\"ds-product-price\">R$ 42,00</span><button type=\"button\" class=\"ds-quick-add\"><svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Adicionar</span></button></div></article>",
+      "css": ".ds-product-card { width: 256px; background: var(--color-surface-warm, #FDF5E9); border-radius: var(--radius-lg, 18px); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; font-family: var(--font-body, 'Poppins', Arial, sans-serif); cursor: pointer; transition: transform 200ms ease, box-shadow 200ms ease; } .ds-product-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(24, 13, 10, 0.08); } .ds-product-media { width: 100%; aspect-ratio: 1 / 0.85; border-radius: var(--radius-md, 12px); background: rgba(252, 224, 187, 0.35); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; } .ds-product-title { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -0.2px; line-height: 1.2; text-transform: uppercase; color: var(--color-text, #12212B); } .ds-product-desc { margin: 6px 0 0; font-size: 12px; font-weight: 500; line-height: 1.4; color: var(--color-text-muted, #66594F); } .ds-product-footer { margin-top: 14px; padding-top: 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; } .ds-product-price { font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--color-primary-active, #C25E1B); } .ds-quick-add { display: inline-flex; align-items: center; gap: 4px; min-height: 38px; padding: 0 14px; border-radius: var(--radius-pill, 999px); background: var(--color-surface, #FFFFFE); border: 1px solid var(--color-border, #E9DCCB); color: var(--color-text, #12212B); font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease; } .ds-quick-add:hover { background: var(--color-primary, #FD9519); border-color: var(--color-primary, #FD9519); } .ds-quick-add:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 2px; }"
+    },
+    {
+      "name": "Checkout Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Clean Ivory text input with Oat Border, Warm Umber label, and Flame Amber hover border.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-name\">Nome Completo</label><input id=\"ds-name\" class=\"ds-input\" type=\"text\" placeholder=\"ex: Rafael Oliveira\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; font-family: var(--font-body, 'Poppins', Arial, sans-serif); } .ds-label { font-size: 11px; font-weight: 700; color: var(--color-text-muted, #66594F); } .ds-input { width: 100%; height: 44px; padding: 0 14px; border-radius: var(--radius-md, 12px); background: var(--color-surface, #FFFFFE); border: 1px solid var(--color-border, #E9DCCB); color: var(--color-text, #12212B); font-family: inherit; font-size: 13px; transition: border-color 150ms ease; } .ds-input::placeholder { color: var(--color-text-muted, #66594F); } .ds-input:hover { border-color: var(--color-primary, #FD9519); } .ds-input:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 2px; }"
+    },
+    {
+      "name": "Top Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-link-active",
+      "description": "Sticky Brioche Cream header bar with brand mark, Sienna active indicator, and dark CTA.",
+      "html": "<header class=\"ds-header\"><a href=\"#home\" class=\"ds-brand\"><svg viewBox=\"0 0 40 40\" width=\"32\" height=\"32\" aria-hidden=\"true\"><path d=\"M6 17.5C6 10.5 12.2 6 20 6C27.8 6 34 10.5 34 17.5C34 18.6 33.1 19.5 32 19.5H8C6.9 19.5 6 18.6 6 17.5Z\" fill=\"#FD9519\"/><rect x=\"4.5\" y=\"21.5\" width=\"31\" height=\"4.2\" rx=\"2.1\" fill=\"#FD9519\"/><path d=\"M6 27.5H34C34 30.8 31.3 33.5 28 33.5H12C8.7 33.5 6 30.8 6 27.5Z\" fill=\"#FD9519\"/></svg><span>BurgVoid</span></a><nav class=\"ds-nav\"><a href=\"#home\" class=\"ds-nav-link ds-nav-link--active\">Início</a><a href=\"#menu\" class=\"ds-nav-link\">Cardápio</a><a href=\"#promo\" class=\"ds-nav-link\">Combos</a></nav><button type=\"button\" class=\"ds-header-cta\">Pedir Agora</button></header>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; padding: 0 24px; background: rgba(253, 246, 238, 0.95); border-bottom: 1px solid rgba(233, 220, 203, 0.7); font-family: var(--font-body, 'Poppins', Arial, sans-serif); } .ds-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-display, 'Roboto Slab', Georgia, serif); font-size: 20px; font-weight: 900; color: var(--color-text, #12212B); } .ds-nav { display: flex; align-items: center; gap: 24px; } .ds-nav-link { position: relative; padding: 4px 0; text-decoration: none; font-size: 13px; font-weight: 700; color: var(--color-text, #12212B); transition: color 150ms ease; } .ds-nav-link:hover, .ds-nav-link--active { color: var(--color-primary-active, #C25E1B); } .ds-nav-link--active::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; border-radius: 999px; background: var(--color-primary, #FD9519); } .ds-header-cta { min-height: 40px; padding: 0 18px; border: none; border-radius: 999px; background: var(--color-secondary, #12212B); color: var(--color-text-inverse, #FFFFFE); font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; } .ds-header-cta:focus-visible, .ds-nav-link:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 3px; }"
+    },
+    {
+      "name": "Add-on Selection Option",
+      "kind": "custom",
+      "refersTo": "chip-filter",
+      "description": "Selectable modifier tile pairing an Apricot Glaze active state with tabular add-on price.",
+      "html": "<button type=\"button\" class=\"ds-addon ds-addon--checked\"><span class=\"ds-addon-left\"><span class=\"ds-addon-box\"><svg viewBox=\"0 0 24 24\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"20 6 9 17 4 12\"/></svg></span><span>Cheddar Maturado Duplo</span></span><span class=\"ds-addon-price\">+R$ 8,00</span></button>",
+      "css": ".ds-addon { display: inline-flex; align-items: center; justify-content: space-between; gap: 12px; min-width: 240px; min-height: 44px; padding: 8px 14px; border-radius: var(--radius-md, 12px); border: 1px solid var(--color-border, #E9DCCB); background: var(--color-surface, #FFFFFE); color: var(--color-text, #12212B); font-family: var(--font-body, 'Poppins', Arial, sans-serif); font-size: 12px; font-weight: 600; cursor: pointer; transition: border-color 150ms ease, background-color 150ms ease; } .ds-addon:hover { border-color: var(--color-primary, #FD9519); } .ds-addon--checked { background: rgba(252, 224, 187, 0.6); border-color: var(--color-primary, #FD9519); } .ds-addon-left { display: inline-flex; align-items: center; gap: 8px; } .ds-addon-box { width: 16px; height: 16px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; background: var(--color-primary, #FD9519); color: var(--color-secondary, #12212B); } .ds-addon-price { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--color-primary-active, #C25E1B); } .ds-addon:focus-visible { outline: 3px solid var(--color-secondary, #12212B); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Artisanal Smokehouse Counter",
+    "overview": "BurgVoid pairs a warm culinary editorial sheet with bold, direct-to-consumer ordering clarity. Rather than mimicking sterile tech minimalism or cluttered fast-food coupon flyers, the interface stages high-resolution food photography directly onto cream and toasted-parchment planes framed by heavy slab-serif headlines and decisive cast-iron slate anchors.\n\nThe visual system is appetizing, tactile, and direct: generous pill buttons invite immediate action, tonal cream layers separate browsing from customization without heavy boxes, and warm ember orange punctuates key calls to action, promotional bands, and culinary accents. Every surface balances appetite appeal with scannable BRL pricing and low-friction bag controls.",
+    "keyCharacteristics": [
+      "Warm tonal canvas progression from Brioche Cream (#FDF6EE) to Ivory Sheet (#FFFFFE) to Toasted Parchment (#FDF5E9).",
+      "High-contrast pairing of uppercase black Roboto Slab display typography and geometric Poppins UI copy with tabular-nums pricing.",
+      "Generously rounded tactile surfaces (18px cards, 24px container sheets, 999px pill actions) paired with handcrafted SVG flourishes (brush splash, curved pointer, torn-paper divider).",
+      "Hybrid elevation combining quiet tonal layering at rest with soft warm-tinted ambient shadows on sheets, card hover, and overlays."
+    ],
+    "rules": [
+      {
+        "name": "The Sienna-Over-Cream Contrast Rule",
+        "body": "Never set raw Flame Amber (#FD9519) as small text or inline prices on Brioche Cream (#FDF6EE), Ivory Sheet (#FFFFFE), or Toasted Parchment (#FDF5E9); use Roasted Sienna (#C25E1B) for legible accent text and reserve Flame Amber for large display headlines, fills, and graphic strokes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warmth-Over-Gray Rule",
+        "body": "Never use cool neutral grays (#6B7280, #E5E7EB, #000000) for surfaces, borders, or muted text; every neutral must carry the cream, oat, umber, or cast-iron navy temperature of the smokehouse palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Slab-For-Statement Rule",
+        "body": "Reserve Roboto Slab strictly for uppercase display headlines, section banners, and modal titles; keep all body paragraphs, navigation links, buttons, form controls, and tabular pricing in Poppins.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Price Rule",
+        "body": "Apply tabular-nums (font-variant-numeric: tabular-nums) to every BRL currency figure, quantity counter, phone number, and order code so totals align vertically across cards, modals, and the order drawer.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal-First, Shadow-Second Rule",
+        "body": "Use background stepping (#FDF6EE -> #FFFFFE -> #FDF5E9) and 1px Oat Borders (#E9DCCB) to separate nested regions; reserve noticeable shadows for the main showcase sheet, active hover lifts, and modal overlays.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Multiply-Cutout Photo Rule",
+        "body": "Render isolated product photography with mix-blend-multiply on #FDF6EE, #FFFFFE, or #FDF5E9 surfaces so studio light backgrounds dissolve cleanly into the warm paper palette without hard rectangular edges.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Concentric Nesting Rule",
+        "body": "Step corner radii inward across containment layers (24px outer sheet -> 18px–20px inner cards/banners -> 12px inner media frames -> 999px interactive pills) so nested corners never visually pinch.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do preserve the warm cream-to-parchment tonal stepping (#FDF6EE -> #FFFFFE -> #FDF5E9) as the structural backbone of every page and overlay.",
+      "Do use Roasted Sienna (#C25E1B) rather than Flame Amber (#FD9519) for prices, kickers, and active text links on light surfaces.",
+      "Do enforce 44px minimum interactive heights on primary buttons, inputs, icon close buttons, and mobile nav links, and keep tabular-nums on all BRL figures.",
+      "Do respect prefers-reduced-motion: reduce by collapsing transitions and smooth scrolling as defined in src/index.css."
+    ],
+    "donts": [
+      "Don't introduce cold grays, pure #000000 blacks, or neon tech gradients that break the warm smokehouse counter palette.",
+      "Don't apply Roboto Slab to body paragraphs, ingredient tags, or form inputs—keep slab-serif strictly for uppercase display and section headings.",
+      "Don't wrap isolated food cutouts in heavy bordered boxes on top of #FDF5E9 cards; rely on mix-blend-multiply so imagery sits naturally on the parchment plane.",
+      "Don't replace pill (999px) buttons with sharp rectangular buttons or strip away hover-lift and focus-visible contrast rings."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BurgVoid — Artisanal Burgers & Combos",
+  "description": "BurgVoid craft burger house featuring fresh ingredients, grilled-to-perfection patties, signature combos, and fast delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

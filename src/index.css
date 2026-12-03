@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary */
+  --color-primary: #FD9519;
+  --color-primary-hover: #E87908;
+  --color-primary-active: #C25E1B;
+  --color-primary-light: #FCE0BB;
+
+  /* Secondary */
+  --color-secondary: #12212B;
+  --color-secondary-dark: #180D0A;
+  --color-brown: #4E220D;
+
+  /* Backgrounds */
+  --color-background: #FDF6EE;
+  --color-surface: #FFFFFE;
+  --color-surface-warm: #FDF5E9;
+  --color-surface-soft: #FEF6E3;
+
+  /* Text */
+  --color-text: #12212B;
+  --color-text-muted: #66594F;
+  --color-text-inverse: #FFFFFE;
+
+  /* Borders */
+  --color-border: #E9DCCB;
+
+  /* States */
+  --color-error: #B93824;
+  --color-success: #34734B;
+  --color-disabled: #C9BBAA;
+  --color-focus: #12212B;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 16px rgba(18, 33, 43, 0.05);
+  --shadow-product: 0 8px 24px rgba(24, 13, 10, 0.10);
+  --shadow-floating: 0 12px 32px rgba(18, 33, 43, 0.16);
+
+  /* Container */
+  --container-width: 1160px;
+  --container-padding: 28px;
+
+  /* Typography */
+  --font-display: "Roboto Slab", Georgia, serif;
+  --font-body: "Poppins", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.burgvoid-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .burgvoid-container {
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
+}
+
+/* Primary interactive button base following Design System tokens */
+.bv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 24px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bv-btn:active {
+  transform: scale(0.97);
+}
+
+.bv-btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+  border: 1.5px solid transparent;
+}
+
+.bv-btn--primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+.bv-btn--secondary {
+  background-color: transparent;
+  color: var(--color-secondary);
+  border: 1.5px solid var(--color-secondary);
+}
+
+.bv-btn--secondary:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
+  transform: translateY(-2px);
+}
+
+.bv-btn--dark {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
+  border: 1.5px solid transparent;
+}
+
+.bv-btn--dark:hover {
+  background-color: #1e3342;
+  transform: translateY(-1px);
+}
+
+.bv-btn--promo {
+  background-color: var(--color-primary);
+  color: var(--color-secondary);
+  border: 1.5px solid transparent;
+}
+
+.bv-btn--promo:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
